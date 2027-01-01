@@ -18,7 +18,7 @@ npm run dev
 
 **Login:**
 - Email: `admin@techx.com`
-- Password: `password123`
+- Password: set via `SEED_ADMIN_PASSWORD` in `techxapi/.env.example`
 
 ### Start Student App (Optional)
 ```bash
@@ -93,8 +93,8 @@ curl -X POST http://localhost:5000/auth/signup \
     "firstName": "Test",
     "lastName": "Marketer",
     "email": "test@test.com",
-    "password": "password123",
-    "confirmPassword": "password123",
+    "password": "<your-password>",
+    "confirmPassword": "<your-password>",
     "phoneNumber": "1234567890",
     "location": "Lagos",
     "userType": "marketer"
@@ -110,8 +110,8 @@ curl -X POST http://localhost:5000/auth/signup \
     "firstName": "Test",
     "lastName": "Student",
     "email": "student@test.com",
-    "password": "password123",
-    "confirmPassword": "password123",
+    "password": "<your-password>",
+    "confirmPassword": "<your-password>",
     "phoneNumber": "0987654321",
     "location": "Abuja",
     "userType": "student",

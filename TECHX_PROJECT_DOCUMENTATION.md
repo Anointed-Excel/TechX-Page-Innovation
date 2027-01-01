@@ -256,8 +256,8 @@ POST /auth/signup
   "firstName": "Jane",
   "lastName": "Marketer",
   "email": "jane@example.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "1234567890",
   "location": "Lagos",
   "userType": "marketer",
@@ -283,8 +283,8 @@ POST /auth/signup
   "firstName": "John",
   "lastName": "Student",
   "email": "john@example.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "0987654321",
   "location": "Abuja",
   "userType": "student",
@@ -513,8 +513,8 @@ Content-Type: application/json
   "firstName": "Jane",
   "lastName": "Child",
   "email": "jane@test.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "1234567890",
   "location": "Lagos",
   "userType": "marketer",
@@ -661,7 +661,7 @@ DELETE /admin/delete-admin/:id - Delete admin (SuperAdmin only)
 - URL: `http://localhost:5173/admin-login`
 - Credentials (default):
   - Email: `admin@techx.com`
-  - Password: `password123`
+  - Password: set via `SEED_ADMIN_PASSWORD` (see `techxapi/.env.example`)
 
 **Key Pages:**
 
@@ -927,7 +927,7 @@ Dashboard runs on: `http://localhost:5173`
 4. **Login:**
 - URL: `http://localhost:5173/admin-login`
 - Email: `admin@techx.com`
-- Password: `password123`
+- Password: set via `SEED_ADMIN_PASSWORD` (see `techxapi/.env.example`)
 
 ### C. Student App Setup (Optional)
 
@@ -961,8 +961,8 @@ POST http://localhost:5000/auth/signup
   "firstName": "Alice",
   "lastName": "Parent",
   "email": "alice@test.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "1234567890",
   "location": "Lagos",
   "userType": "marketer"
@@ -977,8 +977,8 @@ POST http://localhost:5000/auth/signup
   "firstName": "Bob",
   "lastName": "Child",
   "email": "bob@test.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "0987654321",
   "location": "Abuja",
   "userType": "marketer",
@@ -1010,8 +1010,8 @@ POST http://localhost:5000/auth/signup
   "firstName": "Student1",
   "lastName": "Test",
   "email": "student1@test.com",
-  "password": "password123",
-  "confirmPassword": "password123",
+  "password": "<your-password>",
+  "confirmPassword": "<your-password>",
   "phoneNumber": "1111111111",
   "location": "Lagos",
   "userType": "student",

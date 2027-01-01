@@ -20,7 +20,7 @@ cd tech-x-admin-dashboard
 npm run dev
 ```
 **Runs on:** http://localhost:5173
-**Login:** admin@techx.com / password123
+**Login:** admin@techx.com, password set via `SEED_ADMIN_PASSWORD` (see `techxapi/.env.example`)
 
 ---
 
@@ -203,8 +203,8 @@ curl -X POST http://localhost:5000/auth/signup \
     "firstName": "Jane",
     "lastName": "Marketer",
     "email": "jane@test.com",
-    "password": "password123",
-    "confirmPassword": "password123",
+    "password": "<your-password>",
+    "confirmPassword": "<your-password>",
     "phoneNumber": "1234567890",
     "location": "Lagos",
     "userType": "marketer"
@@ -219,8 +219,8 @@ curl -X POST http://localhost:5000/auth/signup \
     "firstName": "John",
     "lastName": "Student",
     "email": "john@test.com",
-    "password": "password123",
-    "confirmPassword": "password123",
+    "password": "<your-password>",
+    "confirmPassword": "<your-password>",
     "phoneNumber": "0987654321",
     "location": "Abuja",
     "userType": "student",

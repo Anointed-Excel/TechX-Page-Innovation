@@ -18,8 +18,14 @@ const seedAdmin = async () => {
             process.exit(0);
         }
 
+        const seedPassword = process.env.SEED_ADMIN_PASSWORD;
+        if (!seedPassword) {
+            console.error('SEED_ADMIN_PASSWORD is not set. Refusing to seed a default admin.');
+            process.exit(1);
+        }
+
         const salt = await bcrypt.genSalt(10);
-        const hashedPassword = await bcrypt.hash('password123', salt);
+        const hashedPassword = await bcrypt.hash(seedPassword, salt);
 
         const newAdmin = new Admin({
             firstName: 'Super',
@@ -33,7 +39,7 @@ const seedAdmin = async () => {
         await newAdmin.save();
         console.log('Super Admin created successfully');
         console.log('Email: admin@techx.com');
-        console.log('Password: password123');
+        console.log('Password: (the value of SEED_ADMIN_PASSWORD)');
 
         process.exit(0);
     } catch (error) {
